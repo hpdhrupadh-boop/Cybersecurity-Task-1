@@ -1,0 +1,47 @@
+Nmap 7.993 scan results
+Redacted copy for internship submission
+Original IP addresses, network range, and MAC addresses have been replaced with labels.
+
+Command used:
+nmap -sS -oN "%USERPROFILE%\Desktop\scan-results.txt" [LOCAL NETWORK RANGE REDACTED]
+
+Starting Nmap 7.993
+
+Nmap scan report for Router
+Host is up (0.016s latency).
+Not shown: 995 filtered tcp ports (no-response)
+PORT    STATE SERVICE
+53/tcp  open  domain
+80/tcp  open  http
+139/tcp open  netbios-ssn
+443/tcp open  https
+445/tcp open  microsoft-ds
+MAC Address: [REDACTED]
+
+Nmap scan report for Device 1
+Host is up (0.0093s latency).
+All 1000 scanned ports are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: [REDACTED] (Samsung Electronics)
+
+Nmap scan report for Device 2
+Host is up (0.012s latency).
+All 1000 scanned ports are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: [REDACTED] (Vendor unknown)
+
+Nmap scan report for My Laptop
+Host is up (0.0000030s latency).
+Not shown: 997 closed tcp ports (reset)
+PORT    STATE SERVICE
+135/tcp open  msrpc
+139/tcp open  netbios-ssn
+445/tcp open  microsoft-ds
+
+Nmap done: 256 IP addresses (4 hosts up) scanned in 55.42 seconds
+
+Privacy note:
+- All private IPv4 addresses and the scanned network range have been removed.
+- MAC addresses have been removed.
+- Device labels are generic.
+- Port numbers, service names, states, and scan summary are retained from the supplied screenshot.
